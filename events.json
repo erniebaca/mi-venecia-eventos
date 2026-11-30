@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "nota": "Eventos extra de Mi Venecia. La guía los suma a su lista fija cada vez que se abre.",
  "events": [
   {
@@ -69,25 +69,69 @@
    "x": false
   },
   {
-   "s": "2026-11-06",
-   "e": "2026-11-29",
+   "s": "2026-06-12",
+   "e": "2027-03-30",
    "c": "cultura",
    "n": {
-    "it": "Mostra: Arte Laguna Prize",
-    "es": "Exposición: Arte Laguna Prize",
-    "en": "Exhibition: Arte Laguna Prize"
+    "it": "Mostra: Babel (Marco Toso Borella)",
+    "es": "Exposición: Babel (Marco Toso Borella)",
+    "en": "Exhibition: Babel (Marco Toso Borella)"
    },
    "d": {
-    "it": "Le opere finaliste del premio internazionale di arte contemporanea Arte Laguna.",
-    "es": "Las obras finalistas del premio internacional de arte contemporáneo Arte Laguna.",
-    "en": "Finalist works of the Arte Laguna international contemporary art prize."
+    "it": "Le opere in vetro e mosaico dell’artista muranese Marco Toso Borella al Museo del Vetro.",
+    "es": "Obras en vidrio y mosaico del artista de Murano Marco Toso Borella en el Museo del Vidrio.",
+    "en": "Glass and mosaic works by Murano artist Marco Toso Borella at the Glass Museum."
    },
    "l": {
-    "it": "Arsenale Nord (Castello)",
-    "es": "Arsenale Nord (Castello)",
-    "en": "Arsenale Nord (Castello)"
+    "it": "Museo del Vetro (Murano)",
+    "es": "Museo del Vidrio (Murano)",
+    "en": "Glass Museum (Murano)"
    },
-   "q": "Arsenale Nord, Venezia",
+   "q": "Museo del Vetro, Murano, Venezia",
+   "x": false
+  },
+  {
+   "s": "2026-09-23",
+   "e": "2027-01-11",
+   "c": "cultura",
+   "n": {
+    "it": "Mostra: Nel segno di Venezia. La donazione Favaretto Rubelli",
+    "es": "Exposición: Nel segno di Venezia. La donación Favaretto Rubelli",
+    "en": "Exhibition: Nel segno di Venezia. The Favaretto Rubelli donation"
+   },
+   "d": {
+    "it": "Ventinove disegni di maestri veneziani del Settecento donati al museo, esposti nel portego del primo piano. Ore 10-18, martedì chiuso.",
+    "es": "Veintinueve dibujos de maestros venecianos del siglo XVIII donados al museo, en el portego de la primera planta. De 10 a 18 h, cerrado los martes.",
+    "en": "Twenty-nine drawings by 18th-century Venetian masters donated to the museum, shown in the first-floor portego. 10 am–6 pm, closed Tuesdays."
+   },
+   "l": {
+    "it": "Ca’ Rezzonico (Dorsoduro)",
+    "es": "Ca’ Rezzonico (Dorsoduro)",
+    "en": "Ca’ Rezzonico (Dorsoduro)"
+   },
+   "q": "Ca' Rezzonico, Venezia",
+   "x": false
+  },
+  {
+   "s": "2026-11-05",
+   "e": "2027-02-14",
+   "c": "cultura",
+   "n": {
+    "it": "Mostra: Luca Bertolo. L’inizio ci assale",
+    "es": "Exposición: Luca Bertolo. L’inizio ci assale",
+    "en": "Exhibition: Luca Bertolo. L’inizio ci assale"
+   },
+   "d": {
+    "it": "Dipinti recenti del pittore Luca Bertolo in un palazzetto affacciato sul Canal Grande.",
+    "es": "Pinturas recientes del pintor Luca Bertolo en un pequeño palacio sobre el Gran Canal.",
+    "en": "Recent paintings by Luca Bertolo in a small palazzo on the Grand Canal."
+   },
+   "l": {
+    "it": "Palazzetto Marcello (Cannaregio)",
+    "es": "Palazzetto Marcello (Cannaregio)",
+    "en": "Palazzetto Marcello (Cannaregio)"
+   },
+   "q": "Palazzetto Marcello, Venezia",
    "x": false
   },
   {
@@ -223,6 +267,28 @@
    "x": false
   },
   {
+   "s": "2026-12-12",
+   "e": "2027-02-07",
+   "c": "cultura",
+   "n": {
+    "it": "Mostra: Omaggio a Silvio Gagno",
+    "es": "Exposición: Homenaje a Silvio Gagno",
+    "en": "Exhibition: Tribute to Silvio Gagno"
+   },
+   "d": {
+    "it": "Omaggio al pittore Silvio Gagno nelle Sale Dom Pérignon del museo d’arte moderna.",
+    "es": "Homenaje al pintor Silvio Gagno en las Salas Dom Pérignon del museo de arte moderno.",
+    "en": "A tribute to painter Silvio Gagno in the Dom Pérignon rooms of the modern art museum."
+   },
+   "l": {
+    "it": "Ca’ Pesaro (Santa Croce)",
+    "es": "Ca’ Pesaro (Santa Croce)",
+    "en": "Ca’ Pesaro (Santa Croce)"
+   },
+   "q": "Ca' Pesaro, Venezia",
+   "x": false
+  },
+  {
    "s": "2026-12-15",
    "e": "2026-12-16",
    "c": "teatro",
@@ -286,6 +352,28 @@
     "en": "Teatro La Fenice (San Marco)"
    },
    "q": "Teatro La Fenice, Venezia",
+   "x": false
+  },
+  {
+   "s": "2026-12-20",
+   "e": "2026-12-20",
+   "c": "teatro",
+   "n": {
+    "it": "Concerto a lume di candela: classici di Natale",
+    "es": "Concierto a la luz de las velas: clásicos navideños",
+    "en": "Candlelight concert: Christmas classics"
+   },
+   "d": {
+    "it": "Il Dafne Quartet suona i grandi classici natalizi tra centinaia di candele. Due turni, ore 19:00 e 21:30 (circa 60 minuti).",
+    "es": "El Dafne Quartet interpreta los grandes clásicos navideños entre cientos de velas. Dos pases, a las 19:00 y 21:30 (unos 60 minutos).",
+    "en": "The Dafne Quartet plays Christmas classics among hundreds of candles. Two sessions, 7 pm and 9:30 pm (about 60 minutes)."
+   },
+   "l": {
+    "it": "Scuola Grande di San Giovanni Evangelista (San Polo)",
+    "es": "Scuola Grande di San Giovanni Evangelista (San Polo)",
+    "en": "Scuola Grande di San Giovanni Evangelista (San Polo)"
+   },
+   "q": "Scuola Grande di San Giovanni Evangelista, Venezia",
    "x": false
   }
  ]
