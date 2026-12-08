@@ -1,0 +1,21 @@
+name: Prueba marea
+on:
+  push:
+    branches: [prueba-marea]
+    paths: [".github/workflows/marea-prueba.yml"]
+permissions:
+  contents: write
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar el boletin del Comune
+        run: |
+          mkdir -p prueba
+          curl -fsSL --max-time 60 -o prueba/boletin.jpg https://www.comune.venezia.it/sites/default/files/publicCPSM/png/bollettino_grafico.jpg
+          file prueba/boletin.jpg
+      - name: Guardar
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add prueba; git commit -m "Boletin de prueba"; git push
