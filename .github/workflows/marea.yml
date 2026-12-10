@@ -1,7 +1,11 @@
 name: Marea diaria
 on:
   schedule:
-    - cron: "17 5 * * *"   # 06:17 en Venecia en invierno, 07:17 en verano
+    # Varios intentos por la mañana (hora UTC); en cuanto uno guarda la marea del día, los demás no hacen nada
+    - cron: "17 5 * * *"
+    - cron: "47 6 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 10 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,22 +18,44 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
-      - name: Instalar lector
+      - name: Ver si ya se guardo la marea de hoy
+        id: hoy
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq tesseract-ocr python3-numpy python3-pil
+          ult=$(TZ=Europe/Rome git log -1 --author=github-actions --format=%cd --date=format-local:%F -- marea.json || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$ult" = "$(TZ=Europe/Rome date +%F)" ]; then
+            echo "listo=1" >> "$GITHUB_OUTPUT"; echo "La marea de hoy ya estaba guardada."
+          fi
       - name: Descargar el boletin del Comune
-        run: curl -fsSL --retry 2 --max-time 60 -o "$RUNNER_TEMP/boletin.jpg" https://www.comune.venezia.it/sites/default/files/publicCPSM/png/bollettino_grafico.jpg
+        id: bajar
+        if: steps.hoy.outputs.listo != '1'
+        run: |
+          f="$RUNNER_TEMP/boletin.jpg"
+          if curl -fsSL --retry 2 --max-time 60 -o "$f" https://www.comune.venezia.it/sites/default/files/publicCPSM/png/bollettino_grafico.jpg \
+             && file -b --mime-type "$f" | grep -q '^image/'; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=MAREA-SIN-IMAGEN::El Comune no entrego la imagen del boletin ($(file -b --mime-type "$f" 2>/dev/null || echo 'sin archivo')). Se conserva la ultima marea guardada."
+          fi
       - name: Leer el grafico
-        run: /usr/bin/python3 herramientas/leer_marea.py "$RUNNER_TEMP/boletin.jpg" marea.json
+        id: leer
+        if: steps.bajar.outputs.ok == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr python3-numpy python3-pil >/dev/null
+          if /usr/bin/python3 herramientas/leer_marea.py "$RUNNER_TEMP/boletin.jpg" marea.json 2> "$RUNNER_TEMP/err.txt"; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            git checkout -- marea.json 2>/dev/null || true
+            echo "::warning title=MAREA-SIN-LECTURA::$(tail -n 1 "$RUNNER_TEMP/err.txt" | tr -d '\r') Se conserva la ultima marea guardada."
+          fi
       - name: Guardar marea.json
+        if: steps.leer.outputs.ok == '1'
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add marea.json
-          git diff --cached --quiet && exit 0
+          if git diff --cached --quiet; then echo "Sin cambios: el Comune no publico un boletin nuevo."; exit 0; fi
           git commit -m "Marea actualizada $(TZ=Europe/Rome date +%F)"
           git pull --rebase origin main
           git push origin HEAD:main
