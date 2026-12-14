@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-14",
  "nota": "Eventos extra de Mi Venecia. La guía los suma a su lista fija cada vez que se abre.",
  "events": [
   {
@@ -158,28 +158,6 @@
   },
   {
    "s": "2026-11-14",
-   "e": "2027-02-14",
-   "c": "cultura",
-   "n": {
-    "it": "Mostra: Le parole e le cose",
-    "es": "Exposición: Le parole e le cose",
-    "en": "Exhibition: Le parole e le cose"
-   },
-   "d": {
-    "it": "Quindici anni di incontri nel mondo dell’arte, nel palazzo della celebre scala a chiocciola.",
-    "es": "Quince años de encuentros en el mundo del arte, en el palacio de la célebre escalera de caracol.",
-    "en": "Fifteen years of encounters in the art world, in the palace with the famous spiral staircase."
-   },
-   "l": {
-    "it": "Scala Contarini del Bovolo (San Marco)",
-    "es": "Scala Contarini del Bovolo (San Marco)",
-    "en": "Scala Contarini del Bovolo (San Marco)"
-   },
-   "q": "Scala Contarini del Bovolo, Venezia",
-   "x": false
-  },
-  {
-   "s": "2026-11-14",
    "e": "2027-03-29",
    "c": "cultura",
    "n": {
@@ -198,6 +176,28 @@
     "en": "Peggy Guggenheim Collection (Dorsoduro)"
    },
    "q": "Collezione Peggy Guggenheim, Venezia",
+   "x": false
+  },
+  {
+   "s": "2026-11-14",
+   "e": "2027-02-14",
+   "c": "cultura",
+   "n": {
+    "it": "Mostra: Le parole e le cose",
+    "es": "Exposición: Le parole e le cose",
+    "en": "Exhibition: Le parole e le cose"
+   },
+   "d": {
+    "it": "Quindici anni di incontri nel mondo dell’arte, nel palazzo della celebre scala a chiocciola.",
+    "es": "Quince años de encuentros en el mundo del arte, en el palacio de la célebre escalera de caracol.",
+    "en": "Fifteen years of encounters in the art world, in the palace with the famous spiral staircase."
+   },
+   "l": {
+    "it": "Scala Contarini del Bovolo (San Marco)",
+    "es": "Scala Contarini del Bovolo (San Marco)",
+    "en": "Scala Contarini del Bovolo (San Marco)"
+   },
+   "q": "Scala Contarini del Bovolo, Venezia",
    "x": false
   },
   {
@@ -245,6 +245,28 @@
    "x": false
   },
   {
+   "s": "2026-12-01",
+   "e": "2027-01-19",
+   "c": "cultura",
+   "n": {
+    "it": "Mostra: La “modernità minoica” di Creta",
+    "es": "Exposición: La “modernidad minoica” de Creta",
+    "en": "Exhibition: The “Minoan modernity” of Crete"
+   },
+   "d": {
+    "it": "Come l’arte minoica ispirò gli scialli Knossos e gli abiti Delphos di Mariano Fortuny: matrici di stampa, foto d’epoca, costumi e libri al secondo piano del museo.",
+    "es": "Cómo el arte minoico inspiró los chales Knossos y los vestidos Delphos de Mariano Fortuny: matrices de estampado, fotos de época, trajes y libros en la segunda planta del museo.",
+    "en": "How Minoan art inspired Mariano Fortuny’s Knossos shawls and Delphos gowns: printing blocks, period photographs, costumes and books on the museum’s second floor."
+   },
+   "l": {
+    "it": "Museo Fortuny (San Marco)",
+    "es": "Museo Fortuny (San Marco)",
+    "en": "Fortuny Museum (San Marco)"
+   },
+   "q": "Palazzo Fortuny, Venezia",
+   "x": false
+  },
+  {
    "s": "2026-12-05",
    "e": "2027-02-07",
    "c": "cultura",
@@ -267,28 +289,6 @@
    "x": false
   },
   {
-   "s": "2026-12-11",
-   "e": "2026-12-13",
-   "c": "festa",
-   "n": {
-    "it": "Isola del Natale al Lido",
-    "es": "Isla de la Navidad en el Lido",
-    "en": "Christmas Island at the Lido"
-   },
-   "d": {
-    "it": "Fine settimana di concerti, spettacoli, laboratori e Casa di Babbo Natale per tutta la famiglia.",
-    "es": "Fin de semana de conciertos, espectáculos, talleres y Casa de Papá Noel para toda la familia.",
-    "en": "A weekend of concerts, shows, workshops and Santa’s House for the whole family."
-   },
-   "l": {
-    "it": "Palazzo del Cinema (Lido)",
-    "es": "Palazzo del Cinema (Lido)",
-    "en": "Palazzo del Cinema (Lido)"
-   },
-   "q": "Palazzo del Cinema, Lido di Venezia",
-   "x": false
-  },
-  {
    "s": "2026-12-12",
    "e": "2027-02-07",
    "c": "cultura",
@@ -308,28 +308,6 @@
     "en": "Ca’ Pesaro (Santa Croce)"
    },
    "q": "Ca' Pesaro, Venezia",
-   "x": false
-  },
-  {
-   "s": "2026-12-15",
-   "e": "2026-12-16",
-   "c": "teatro",
-   "n": {
-    "it": "Concerto di Natale",
-    "es": "Concierto de Navidad",
-    "en": "Christmas concert"
-   },
-   "d": {
-    "it": "Cappella Marciana diretta da Marco Gemmani, omaggio a Giovanni Legrenzi nel 400° della nascita. Ore 20:00; ingresso riservato a inviti e abbonati.",
-    "es": "Capilla Marciana dirigida por Marco Gemmani, homenaje a Giovanni Legrenzi en el 400.º aniversario de su nacimiento. A las 20:00; entrada reservada a invitados y abonados.",
-    "en": "The Cappella Marciana under Marco Gemmani, honouring Giovanni Legrenzi on his 400th birth anniversary. 8 pm; admission by invitation and for subscribers only."
-   },
-   "l": {
-    "it": "Basilica di San Marco (San Marco)",
-    "es": "Basílica de San Marcos (San Marco)",
-    "en": "St Mark’s Basilica (San Marco)"
-   },
-   "q": "Basilica di San Marco, Venezia",
    "x": false
   },
   {
@@ -440,6 +418,28 @@
     "en": "Piazzetta San Marco (San Marco)"
    },
    "q": "Piazzetta San Marco, Venezia",
+   "x": false
+  },
+  {
+   "s": "2027-01-09",
+   "e": "2027-01-10",
+   "c": "teatro",
+   "n": {
+    "it": "Concerto del Coro: Petite Messe Solennelle (Pierini)",
+    "es": "Concierto del Coro: Petite Messe Solennelle (Pierini)",
+    "en": "Choir concert: Petite Messe Solennelle (Pierini)"
+   },
+   "d": {
+    "it": "Il Coro del Teatro La Fenice, diretto da Elena Pierini, esegue la Petite Messe Solennelle di Rossini con due pianoforti e harmonium. Sabato ore 20:00, domenica ore 17:00.",
+    "es": "El Coro del Teatro La Fenice, dirigido por Elena Pierini, interpreta la Petite Messe Solennelle de Rossini con dos pianos y armonio. Sábado a las 20:00, domingo a las 17:00.",
+    "en": "The La Fenice Chorus, led by Elena Pierini, performs Rossini’s Petite Messe Solennelle with two pianos and harmonium. Saturday 8 pm, Sunday 5 pm."
+   },
+   "l": {
+    "it": "Teatro Malibran (Cannaregio)",
+    "es": "Teatro Malibran (Cannaregio)",
+    "en": "Teatro Malibran (Cannaregio)"
+   },
+   "q": "Teatro Malibran, Venezia",
    "x": false
   }
  ]
