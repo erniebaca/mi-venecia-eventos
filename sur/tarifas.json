@@ -1,0 +1,359 @@
+{
+ "year": 2026,
+ "updated": "2026-12-17",
+ "note": "Daily berth rates in EUR for SUR (14.00 m LOA, 4.50 m beam, monohull). rates: [from MM-DD, to MM-DD, price]; null = no published rate. open: seasonal opening window.",
+ "places": {
+  "primero": {
+   "name": "Marina Primero, Grado",
+   "rates": null
+  },
+  "sangiusto": {
+   "name": "Marina San Giusto, Trieste",
+   "rates": [
+    [
+     "01-01",
+     "12-31",
+     118
+    ]
+   ]
+  },
+  "piran": {
+   "name": "Piran harbour",
+   "rates": null
+  },
+  "portoroz": {
+   "name": "Marina Portorož",
+   "rates": [
+    [
+     "05-01",
+     "09-30",
+     115
+    ],
+    [
+     "10-01",
+     "04-30",
+     85
+    ]
+   ]
+  },
+  "porec": {
+   "name": "Marina Poreč",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     115
+    ],
+    [
+     "04-01",
+     "06-30",
+     90
+    ],
+    [
+     "09-01",
+     "09-30",
+     90
+    ],
+    [
+     "10-01",
+     "03-31",
+     61
+    ]
+   ],
+   "approx": true
+  },
+  "rovinj": {
+   "name": "ACI Marina Rovinj",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     238
+    ],
+    [
+     "04-01",
+     "06-30",
+     226
+    ],
+    [
+     "09-01",
+     "10-31",
+     226
+    ],
+    [
+     "11-01",
+     "03-31",
+     158
+    ]
+   ]
+  },
+  "brijuni": {
+   "name": "Brijuni — Veliki Brijun port",
+   "rates": [
+    [
+     "06-01",
+     "09-30",
+     280
+    ],
+    [
+     "10-01",
+     "05-31",
+     180
+    ]
+   ],
+   "approx": true
+  },
+  "umag": {
+   "name": "ACI Marina Umag",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     116
+    ],
+    [
+     "04-01",
+     "06-30",
+     110
+    ],
+    [
+     "09-01",
+     "10-31",
+     110
+    ],
+    [
+     "11-01",
+     "03-31",
+     104
+    ]
+   ]
+  },
+  "pula": {
+   "name": "ACI Marina Pula",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     132
+    ],
+    [
+     "04-01",
+     "06-30",
+     126
+    ],
+    [
+     "09-01",
+     "10-31",
+     126
+    ],
+    [
+     "11-01",
+     "03-31",
+     104
+    ]
+   ]
+  },
+  "veruda": {
+   "name": "Marina Veruda, Pula",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     125
+    ]
+   ],
+   "approx": true
+  },
+  "losinj": {
+   "name": "Marina Lošinj, Mali Lošinj",
+   "rates": [
+    [
+     "06-01",
+     "09-30",
+     129
+    ],
+    [
+     "04-01",
+     "05-31",
+     95
+    ],
+    [
+     "10-01",
+     "03-31",
+     95
+    ]
+   ],
+   "approx": true
+  },
+  "ilovik": {
+   "name": "Ilovik — Sv. Petar buoy field",
+   "rates": null,
+   "open": [
+    "04-15",
+    "10-15"
+   ]
+  },
+  "molat": {
+   "name": "Brgulje (Molat) buoy field",
+   "rates": null,
+   "open": [
+    "05-01",
+    "10-15"
+   ]
+  },
+  "zadar": {
+   "name": "Marina Zadar (Tankerkomerc)",
+   "rates": null
+  },
+  "telascica": {
+   "name": "Telašćica — park buoys",
+   "rates": [
+    [
+     "01-01",
+     "12-31",
+     0
+    ]
+   ],
+   "open": [
+    "04-01",
+    "10-31"
+   ],
+   "free": true
+  },
+  "piskera": {
+   "name": "ACI Marina Piškera (Kornati)",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     146
+    ],
+    [
+     "04-01",
+     "06-30",
+     126
+    ],
+    [
+     "09-01",
+     "10-31",
+     132
+    ]
+   ],
+   "open": [
+    "04-01",
+    "10-31"
+   ],
+   "approx": true
+  },
+  "sibenik": {
+   "name": "D-Marin Mandalina, Šibenik",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     150
+    ]
+   ],
+   "approx": true
+  },
+  "skradin": {
+   "name": "ACI Marina Skradin",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     160
+    ],
+    [
+     "04-01",
+     "06-30",
+     152
+    ],
+    [
+     "09-01",
+     "10-31",
+     152
+    ],
+    [
+     "11-01",
+     "03-31",
+     120
+    ]
+   ]
+  },
+  "murter": {
+   "name": "ACI Marina Jezera (Murter)",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     136
+    ],
+    [
+     "04-01",
+     "06-30",
+     128
+    ],
+    [
+     "09-01",
+     "10-31",
+     128
+    ],
+    [
+     "11-01",
+     "03-31",
+     112
+    ]
+   ]
+  },
+  "ugljan": {
+   "name": "Olive Island Marina, Sutomišćica",
+   "rates": [
+    [
+     "07-01",
+     "08-31",
+     110
+    ]
+   ],
+   "approx": true
+  },
+  "bozava": {
+   "name": "Božava harbour (Dugi Otok)",
+   "rates": null
+  },
+  "unije": {
+   "name": "Unije — Maračol buoy field",
+   "rates": [
+    [
+     "06-01",
+     "09-30",
+     60
+    ]
+   ],
+   "open": [
+    "05-01",
+    "10-15"
+   ],
+   "approx": true
+  }
+ },
+ "parks": {
+  "kornati": {
+   "rates": [
+    [
+     "06-01",
+     "09-30",
+     95
+    ],
+    [
+     "10-01",
+     "05-31",
+     50
+    ]
+   ]
+  },
+  "telascica": {
+   "rates": null
+  }
+ }
+}
