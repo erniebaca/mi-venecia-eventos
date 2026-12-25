@@ -1,41 +1,13 @@
 {
- "emitido": "2026-12-24T11:00",
+ "emitido": "2026-12-25T10:30",
  "fuente": "Centro Previsioni e Segnalazioni Maree, Comune di Venezia",
  "nota": "Alturas en cm sobre el cero de Punta Salute; horas de Venecia. Lectura automatica del grafico oficial.",
  "mareas": [
   {
-   "t": "2026-12-24T17:15",
-   "h": -30,
+   "t": "2026-12-25T17:55",
+   "h": -35,
    "tipo": "min",
-   "hora_aprox": false,
-   "tendencia": false
-  },
-  {
-   "t": "2026-12-25T00:05",
-   "h": 75,
-   "tipo": "max",
-   "hora_aprox": false,
-   "tendencia": false
-  },
-  {
-   "t": "2026-12-25T05:15",
-   "h": 25,
-   "tipo": "min",
-   "hora_aprox": false,
-   "tendencia": false
-  },
-  {
-   "t": "2026-12-25T10:50",
-   "h": 80,
-   "tipo": "max",
-   "hora_aprox": false,
-   "tendencia": false
-  },
-  {
-   "t": "2026-12-25T17:50",
-   "h": -30,
-   "tipo": "min",
-   "hora_aprox": false,
+   "hora_aprox": true,
    "tendencia": false
   },
   {
@@ -47,16 +19,16 @@
   },
   {
    "t": "2026-12-26T06:00",
-   "h": 15,
+   "h": 20,
    "tipo": "min",
    "hora_aprox": false,
    "tendencia": false
   },
   {
-   "t": "2026-12-26T11:35",
-   "h": 70,
+   "t": "2026-12-26T11:30",
+   "h": 75,
    "tipo": "max",
-   "hora_aprox": true,
+   "hora_aprox": false,
    "tendencia": false
   },
   {
@@ -68,48 +40,76 @@
   },
   {
    "t": "2026-12-27T01:20",
-   "h": 65,
+   "h": 70,
    "tipo": "max",
    "hora_aprox": false,
    "tendencia": false
   },
   {
    "t": "2026-12-27T06:50",
-   "h": 20,
+   "h": 25,
    "tipo": "min",
    "hora_aprox": false,
    "tendencia": false
   },
   {
-   "t": "2026-12-27T12:15",
+   "t": "2026-12-27T12:10",
+   "h": 75,
+   "tipo": "max",
+   "hora_aprox": false,
+   "tendencia": false
+  },
+  {
+   "t": "2026-12-27T19:00",
+   "h": -15,
+   "tipo": "min",
+   "hora_aprox": false,
+   "tendencia": false
+  },
+  {
+   "t": "2026-12-28T02:05",
    "h": 70,
+   "tipo": "max",
+   "hora_aprox": false,
+   "tendencia": false
+  },
+  {
+   "t": "2026-12-28T07:45",
+   "h": 15,
+   "tipo": "min",
+   "hora_aprox": false,
+   "tendencia": false
+  },
+  {
+   "t": "2026-12-28T13:00",
+   "h": 60,
    "tipo": "max",
    "hora_aprox": true,
    "tendencia": true
   },
   {
-   "t": "2026-12-27T19:10",
-   "h": -25,
+   "t": "2026-12-28T19:45",
+   "h": -10,
    "tipo": "min",
    "hora_aprox": true,
    "tendencia": true
   },
   {
-   "t": "2026-12-28T02:15",
+   "t": "2026-12-29T02:50",
    "h": 65,
    "tipo": "max",
    "hora_aprox": true,
    "tendencia": true
   },
   {
-   "t": "2026-12-28T07:55",
-   "h": 20,
+   "t": "2026-12-29T08:45",
+   "h": 25,
    "tipo": "min",
    "hora_aprox": true,
    "tendencia": true
   },
   {
-   "t": "2026-12-28T13:00",
+   "t": "2026-12-29T13:45",
    "h": 55,
    "tipo": "max",
    "hora_aprox": true,
