@@ -1,15 +1,8 @@
 {
- "emitido": "2026-12-26T10:30",
+ "emitido": "2026-12-26T13:30",
  "fuente": "Centro Previsioni e Segnalazioni Maree, Comune di Venezia",
  "nota": "Alturas en cm sobre el cero de Punta Salute; horas de Venecia. Lectura automatica del grafico oficial.",
  "mareas": [
-  {
-   "t": "2026-12-26T11:30",
-   "h": 70,
-   "tipo": "max",
-   "hora_aprox": false,
-   "tendencia": false
-  },
   {
    "t": "2026-12-26T18:25",
    "h": -40,
@@ -18,10 +11,10 @@
    "tendencia": false
   },
   {
-   "t": "2026-12-27T01:20",
+   "t": "2026-12-27T01:25",
    "h": 65,
    "tipo": "max",
-   "hora_aprox": false,
+   "hora_aprox": true,
    "tendencia": false
   },
   {
@@ -47,7 +40,7 @@
   },
   {
    "t": "2026-12-28T02:05",
-   "h": 70,
+   "h": 65,
    "tipo": "max",
    "hora_aprox": false,
    "tendencia": false
@@ -61,21 +54,21 @@
   },
   {
    "t": "2026-12-28T12:55",
-   "h": 60,
+   "h": 55,
    "tipo": "max",
    "hora_aprox": false,
    "tendencia": false
   },
   {
    "t": "2026-12-28T19:40",
-   "h": -10,
+   "h": -15,
    "tipo": "min",
    "hora_aprox": false,
    "tendencia": false
   },
   {
    "t": "2026-12-29T02:45",
-   "h": 70,
+   "h": 65,
    "tipo": "max",
    "hora_aprox": false,
    "tendencia": false
@@ -88,7 +81,7 @@
    "tendencia": false
   },
   {
-   "t": "2026-12-29T13:45",
+   "t": "2026-12-29T13:40",
    "h": 50,
    "tipo": "max",
    "hora_aprox": true,
@@ -109,7 +102,7 @@
    "tendencia": true
   },
   {
-   "t": "2026-12-30T10:05",
+   "t": "2026-12-30T09:35",
    "h": 20,
    "tipo": "min",
    "hora_aprox": true,
